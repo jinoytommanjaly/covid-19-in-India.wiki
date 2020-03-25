@@ -25,7 +25,7 @@ SELECT ?item ?label ?publication_date ?full_work_available_at WHERE {
 }
 ORDER BY DESC (?publication_date)
 ```
-###### [Try it this query now](https://w.wiki/LAx)
+* [Try this query now](https://w.wiki/LAx)
 
 #### For getting Media Bulletins of Tamil Nadu Government date wise (English)
 ##### Here is the query in SPARQL:
@@ -42,7 +42,7 @@ SELECT ?item ?label ?publication_date ?full_work_available_at WHERE {
 }
 ORDER BY DESC (?publication_date)
 ```
-###### [Try it this query now](https://w.wiki/LAz)
+* [Try this query now](https://w.wiki/LAz)
 
 #### For getting Media Bulletins of Karnataka Government date wise (English and Kannada)
 ##### Here is the query in SPARQL:
@@ -59,7 +59,7 @@ SELECT ?item ?label ?publication_date ?full_work_available_at WHERE {
 }
 ORDER BY DESC (?publication_date)
 ```
-###### [Try it this query now](https://w.wiki/LAk)
+* [Try this query now](https://w.wiki/LAk)
 
 #### For getting Media Bulletins of Delhi Government date wise (English)
 ##### Here is the query in SPARQL:
@@ -76,7 +76,7 @@ SELECT ?item ?label ?publication_date ?full_work_available_at WHERE {
 }
 ORDER BY DESC (?publication_date)
 ```
-###### [Try it this query now](https://w.wiki/LB2)
+* [Try this query now](https://w.wiki/LB2)
 
 #### For getting Media Bulletins of Telengana Government date wise (English)
 ##### Here is the query in SPARQL:
@@ -93,4 +93,4 @@ SELECT ?item ?label ?publication_date ?full_work_available_at WHERE {
 }
 ORDER BY DESC (?publication_date)
 ```
-###### [Try it this query now](https://w.wiki/LBN)
++ [Try this query now](https://w.wiki/LBN)
