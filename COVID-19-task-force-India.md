@@ -75,3 +75,20 @@ SELECT ?item ?label ?publication_date ?full_work_available_at WHERE {
 ORDER BY DESC (?publication_date)
 ```
 ###### [Try it this query now](https://w.wiki/LB2)
+
+#### For getting Media Bulletins of Telengana Government date wise (English)
+##### Here is the query in SPARQL:
+```SPARQL
+SELECT ?item ?label ?publication_date ?full_work_available_at WHERE {
+  ?item wdt:P31 wd:Q88163834.
+  SERVICE wikibase:label {
+    bd:serviceParam wikibase:language "en".
+    ?item rdfs:label ?label.
+  }
+  ?item wdt:P921 wd:Q87822053.
+  OPTIONAL { ?item wdt:P577 ?publication_date. }
+  OPTIONAL { ?item wdt:P953 ?full_work_available_at. }
+}
+ORDER BY DESC (?publication_date)
+```
+###### [Try it this query now](https://w.wiki/LBN)
