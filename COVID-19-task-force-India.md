@@ -8,6 +8,8 @@ This area is archive of collections of Media bulletins published by different st
 
 The media bulletins published by various state goverments are linked to Wikidata for references. The items that are created fore each state can be accessed by using sparql qery which is given in descriptions of each state.
 ***
+[Join the Wiki Project task](https://www.wikidata.org/wiki/Wikidata:WikiProject_COVID-19) to add resources and items related to COVID-19 in India and pick up a task and start contributing to the knowledge base.
+***
 #### For getting Media Bulletins of Kerala Government date wise (English and Malayalam)
 ##### Here is the query in SPARQL:
 ```SPARQL
