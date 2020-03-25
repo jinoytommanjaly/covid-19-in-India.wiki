@@ -23,6 +23,8 @@ SELECT ?item ?label ?publication_date ?full_work_available_at WHERE {
 }
 ORDER BY DESC (?publication_date)
 ```
+###### [Try it this query now](https://w.wiki/LAx)
+
 #### For getting Media Bulletins of Tamil Nadu Government date wise (English)
 ##### Here is the query in SPARQL:
 ```SPARQL
@@ -38,6 +40,8 @@ SELECT ?item ?label ?publication_date ?full_work_available_at WHERE {
 }
 ORDER BY DESC (?publication_date)
 ```
+###### [Try it this query now](https://w.wiki/LAz)
+
 #### For getting Media Bulletins of Karnataka Government date wise (English and Kannada)
 ##### Here is the query in SPARQL:
 ```SPARQL
@@ -53,6 +57,8 @@ SELECT ?item ?label ?publication_date ?full_work_available_at WHERE {
 }
 ORDER BY DESC (?publication_date)
 ```
+###### [Try it this query now](https://w.wiki/LAk)
+
 #### For getting Media Bulletins of Delhi Government date wise (English)
 ##### Here is the query in SPARQL:
 ```SPARQL
@@ -68,3 +74,4 @@ SELECT ?item ?label ?publication_date ?full_work_available_at WHERE {
 }
 ORDER BY DESC (?publication_date)
 ```
+###### [Try it this query now](https://w.wiki/LB2)
