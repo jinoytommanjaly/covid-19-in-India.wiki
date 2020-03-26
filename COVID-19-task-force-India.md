@@ -94,3 +94,19 @@ SELECT ?item ?label ?publication_date ?full_work_available_at WHERE {
 ORDER BY DESC (?publication_date)
 ```
 + [Try this query now](https://w.wiki/LBN)
+
+#### For getting Media Bulletins of West Bengal Government date wise (English)
+##### Here is the query in SPARQL:
+```SELECT ?item ?label ?publication_date ?full_work_available_at WHERE {
+  ?item wdt:P31 wd:Q88163834.
+  SERVICE wikibase:label {
+    bd:serviceParam wikibase:language "en".
+    ?item rdfs:label ?label.
+  }
+  ?item wdt:P921 wd:Q87833915.
+  OPTIONAL { ?item wdt:P577 ?publication_date. }
+  OPTIONAL { ?item wdt:P953 ?full_work_available_at. }
+}
+ORDER BY DESC (?publication_date)
+```
++ [Try this query now](https://w.wiki/LG3)
