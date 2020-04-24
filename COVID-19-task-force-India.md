@@ -112,3 +112,16 @@ ORDER BY DESC (?publication_date)
 ORDER BY DESC (?publication_date)
 ```
 + [Try this query now](https://w.wiki/LG3)
+
+#### For getting Media Bulletins of Gujarat Government date wise (Gujarati)
+##### Here is the query in SPARQL:
+```SELECT ?item ?itemLabel ?publication_date ?full_work_available_at WHERE {
+  ?item wdt:P31 wd:Q88163834.
+  ?item wdt:P921 wd:Q88097247.
+  OPTIONAL { ?item wdt:P577 ?publication_date. }
+  OPTIONAL { ?item wdt:P953 ?full_work_available_at. }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],en". }
+}
+ORDER BY DESC (?publication_date)
+```
++ [Try this query now](https://w.wiki/NtT)
